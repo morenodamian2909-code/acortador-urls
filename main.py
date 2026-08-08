@@ -15,7 +15,7 @@ Base.metadata.create_all(bind=engine)
 app = FastAPI(title="Acortador de URLs con Analítica")
 
 # Cambia esto por tu dominio real cuando despliegues en Render
-DOMINIO_BASE = "http://localhost:8000"
+DOMINIO_BASE = "https://acortador-urls-eepy.onrender.com"
 
 
 @app.post("/shorten", response_model=URLResponse)
